@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .print-canvas {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+}
